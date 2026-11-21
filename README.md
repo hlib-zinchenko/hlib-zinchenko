@@ -110,6 +110,19 @@ A strict, copy-able .NET setup where the rules fail the build instead of waiting
 - **Type and model rules:** TypeRules for the shape of types, and ModelRules for EF Core.
 - **Written for AI agents too.** A `CLAUDE.md` carries the same rules, so an agent that drifts gets a compiler error, not a lecture.
 
+**Building blocks for new APIs**
+
+Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All four run in the fintech product above.
+
+- **[Hlibz.Results](https://github.com/hlib-zinchenko/Hlibz.Results)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results)
+  Result pattern with error codes and one error body for every failure, from handlers to the auth gate's 401/403.
+- **[Hlibz.MinimalApi.Endpoints](https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.MinimalApi.Endpoints.svg)](https://www.nuget.org/packages/Hlibz.MinimalApi.Endpoints) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.MinimalApi.Endpoints.svg)](https://www.nuget.org/packages/Hlibz.MinimalApi.Endpoints)
+  One class per minimal API endpoint, mapped for you, with its OpenAPI responses checked at compile time.
+- **[Hlibz.OpenApi](https://github.com/hlib-zinchenko/Hlibz.OpenApi)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.OpenApi.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.OpenApi.AspNetCore) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.OpenApi.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.OpenApi.AspNetCore)
+  Transformers for `Microsoft.AspNetCore.OpenApi`: XML docs, strongly-typed IDs, validation 400s and auth locks on exactly the endpoints they apply to.
+- **[Hlibz.Paging](https://github.com/hlib-zinchenko/Hlibz.Paging)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.Paging.svg)](https://www.nuget.org/packages/Hlibz.Paging) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Paging.svg)](https://www.nuget.org/packages/Hlibz.Paging)
+  Paging and sorting where the DTO says what clients may sort by, and one EF Core call sorts, counts and loads the page.
+
 ### Side projects
 
 **[Karbka](https://karbka.com/)** ([app](https://app.karbka.com/), [repo](https://github.com/hlib-zinchenko/karbka))
