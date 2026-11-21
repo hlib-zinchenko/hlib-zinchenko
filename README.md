@@ -64,18 +64,18 @@ typerules.endpoints.namespace_pattern = **.Endpoints
 
 **[Hlibz.Redoc](https://github.com/hlib-zinchenko/Hlibz.Redoc)**
 [![NuGet](https://img.shields.io/nuget/v/Hlibz.Redoc.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.Redoc.AspNetCore)
-[![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Redoc.Extensions.Core.svg)](https://www.nuget.org/packages/Hlibz.Redoc.Extensions.Core)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Redoc.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.Redoc.AspNetCore)
 
-ReDoc API docs for ASP.NET Core, the way I wanted them. Use it as an adapter for the package you
-already have, or on its own:
+ReDoc API docs for ASP.NET Core, the way I wanted them: ReDoc 3 served from your own app, plus
+adapters for the ReDoc page you may already have:
 
-- **Adapters for Swashbuckle and Redoc.AspNetCore.** A dark theme and a document picker for the
-  ReDoc page you already serve: two lines added to your `UseReDoc` call.
-- **A standalone ReDoc 3 host**, for when someone else's middleware isn't enough:
-  authorization per document, a pre-compressed bundle with real cache headers, a strict CSP with
-  nothing inline, no third-party requests, AOT-compatible.
+- **A standalone ReDoc 3 host** (`Hlibz.Redoc.AspNetCore`): a "Try it" console, which ReDoc itself
+  only has as a paid feature, authorization per document, a pre-compressed bundle with real cache
+  headers, a strict CSP with nothing inline, no third-party requests, AOT-compatible.
 - **Several OpenAPI documents** with a dropdown between them, like Swagger UI's definition
   selector, which ReDoc doesn't have on any version.
+- **Adapters for Swashbuckle and Redoc.AspNetCore.** A dark theme and a document picker for the
+  ReDoc page you already serve: two lines added to your `UseReDoc` call.
 
 ```csharp
 app.MapOpenApi();
