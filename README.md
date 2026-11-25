@@ -112,10 +112,12 @@ A strict, copy-able .NET setup where the rules fail the build instead of waiting
 
 **Building blocks for new APIs**
 
-Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All four run in the fintech product above.
+Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All five run in the fintech product above.
 
 - **[Hlibz.Results](https://github.com/hlib-zinchenko/Hlibz.Results)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results)
   Result pattern with error codes and one error body for every failure, from handlers to the auth gate's 401/403.
+- **[Hlibz.UseCases](https://github.com/hlib-zinchenko/Hlibz.UseCases)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.UseCases.svg)](https://www.nuget.org/packages/Hlibz.UseCases) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.UseCases.svg)](https://www.nuget.org/packages/Hlibz.UseCases)
+  One use case, one handler, many clients: HTTP endpoints, MCP tools, gRPC and jobs all call it. A source generator wires the handlers and validation runs from DataAnnotations on the use case record.
 - **[Hlibz.MinimalApi.Endpoints](https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.MinimalApi.Endpoints.svg)](https://www.nuget.org/packages/Hlibz.MinimalApi.Endpoints) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.MinimalApi.Endpoints.svg)](https://www.nuget.org/packages/Hlibz.MinimalApi.Endpoints)
   REPR-style endpoints for minimal APIs: one class per endpoint, mapped for you, with its OpenAPI responses checked at compile time.
 - **[Hlibz.OpenApi](https://github.com/hlib-zinchenko/Hlibz.OpenApi)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.OpenApi.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.OpenApi.AspNetCore) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.OpenApi.AspNetCore.svg)](https://www.nuget.org/packages/Hlibz.OpenApi.AspNetCore)
