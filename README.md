@@ -1,11 +1,11 @@
 ## Hi, I'm Hlib 👋
 
-Senior .NET backend engineer from Kyiv, Ukraine, with 10+ years of building web products from scratch to production, most recently as a backend lead and startup co-founder.
+Senior .NET backend engineer from Kyiv, Ukraine, with 10+ years of building web products from scratch to production, most recently rescuing a Ruby-to-.NET platform rewrite and co-founding a fintech startup.
 
-- Co-founder & lead engineer of a pre-launch consumer fintech product (private repo): a .NET 10 modular monolith plus web and admin apps, built with an agentic Claude Code workflow (architecture guides, glossary and ADRs as agent context, custom skills, build-breaking guardrails including the libraries below)
-- Back at Developex part-time as backend lead on an AI chat for a B2B client, using MCP, plus the frontend
+- Co-founder & lead engineer of a pre-launch consumer fintech product (private repo): a .NET 11 modular monolith plus web and admin apps, built with an agentic Claude Code workflow (architecture guides, glossary and ADRs as agent context, custom skills, build-breaking guardrails including the libraries below)
+- Back at Developex part-time, building a .NET MCP server for a B2B client that its people use from the desktop AI chat they already have (Claude, ChatGPT, Goose), plus the web frontend
 - Before that, backend lead on a restaurant POS platform at Developex: took over a stalled Ruby-to-.NET rewrite, re-architected it into a modular monolith, delivered multi-tenancy, Auth0 and delivery-aggregator integrations, and hired for the team
-- 5+ years as a lead .NET engineer at Dedicated Lab, a software studio serving US clients
+- 5+ years as a lead .NET engineer at Dedicated Lab, a software studio serving clients in the US, Canada, Australia and the UK
 - Into DDD, modular monoliths, CQRS and clean, boring-in-a-good-way architecture
 - Most of my work lives in private client repos, so this profile is quieter than my commit history
 
@@ -112,7 +112,7 @@ A strict, copy-able .NET setup where the rules fail the build instead of waiting
 
 **Building blocks for new APIs**
 
-Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All five run in the fintech product above.
+Smaller ASP.NET Core packages I pulled out so a new project starts with the plumbing done. All six run in the fintech product above.
 
 - **[Hlibz.Results](https://github.com/hlib-zinchenko/Hlibz.Results)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Results.svg)](https://www.nuget.org/packages/Hlibz.Results)
   Result pattern with error codes and one error body for every failure, from handlers to the auth gate's 401/403.
@@ -124,6 +124,8 @@ Smaller ASP.NET Core packages I pulled out so a new project starts with the plum
   Transformers for `Microsoft.AspNetCore.OpenApi`: XML docs, strongly-typed IDs, validation 400s and auth locks on exactly the endpoints they apply to.
 - **[Hlibz.Paging](https://github.com/hlib-zinchenko/Hlibz.Paging)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.Paging.svg)](https://www.nuget.org/packages/Hlibz.Paging) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.Paging.svg)](https://www.nuget.org/packages/Hlibz.Paging)
   Paging and sorting where the DTO says what clients may sort by, and one EF Core call sorts, counts and loads the page.
+- **[Hlibz.XmlDocs](https://github.com/hlib-zinchenko/Hlibz.XmlDocs)** [![NuGet](https://img.shields.io/nuget/v/Hlibz.XmlDocs.svg)](https://www.nuget.org/packages/Hlibz.XmlDocs) [![NuGet Downloads](https://img.shields.io/nuget/dt/Hlibz.XmlDocs.svg)](https://www.nuget.org/packages/Hlibz.XmlDocs)
+  XML doc comments read at runtime: a `<summary>` written once describes the type in the OpenAPI document and in MCP tool schemas, in the same words.
 
 ### Side projects
 
@@ -139,7 +141,7 @@ Offline-first flashcards app that installs from the browser to a phone, tablet o
 - **Integrations:** Auth0, Stripe, Stream (delivery aggregators)
 - **Testing:** xUnit, Moq, Testcontainers
 - **Frontend (logic side):** Vue.js, TypeScript
-- **AI:** Claude Code (agentic workflows, custom skills), LLM integration, prompt design
+- **AI:** Claude Code (agentic workflows, custom skills), MCP, LLM integration, prompt design
 
 ### Find me
 
