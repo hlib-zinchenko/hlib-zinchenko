@@ -24,7 +24,7 @@ Your team's conventions, enforced on the EF Core model. If an entity breaks one,
   identifier lengths.
 - **Aggregate boundaries.** Roots refer to each other by key only, never delete each other by
   cascade, and each has a concurrency token.
-- **EF Core 8, 9 and 10**, provider-neutral. It's tested on PostgreSQL, SQL Server, SQLite and
+- **EF Core 8 to 11** (8 and 9 on 1.x), provider-neutral. It's tested on PostgreSQL, SQL Server, SQLite and
   MySQL, and against real databases in Docker.
 
 ```csharp
