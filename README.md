@@ -2,7 +2,7 @@
 
 Senior .NET backend engineer from Kyiv, Ukraine, with 10+ years of building web products from scratch to production, most recently rescuing a Ruby-to-.NET platform rewrite and co-founding a fintech startup.
 
-- Co-founder & lead engineer of a pre-launch consumer fintech product (private repo): a .NET 11 modular monolith plus web and admin apps, built with an agentic Claude Code workflow (architecture guides, glossary and ADRs as agent context, custom skills, build-breaking guardrails including the libraries below)
+- Co-founder & lead engineer of a pre-launch consumer fintech product (private repo): a .NET 11 modular monolith with its own MCP server, plus a public site, web app and admin panel, built with an agentic Claude Code workflow (architecture guides, glossary and ADRs as agent context, custom skills, parallel agents, and build-breaking backend guardrails including the libraries below)
 - Back at Developex part-time, building a .NET MCP server for a B2B client that its people use from the desktop AI chat they already have (Claude, ChatGPT, Goose), plus the web frontend
 - Before that, backend lead on a restaurant POS platform at Developex: took over a stalled Ruby-to-.NET rewrite, re-architected it into a modular monolith, delivered multi-tenancy, Auth0 and delivery-aggregator integrations, and hired for the team
 - 5+ years as a lead .NET engineer at Dedicated Lab, a software studio serving clients in the US, Canada, Australia and the UK
@@ -106,7 +106,7 @@ app.MapMcpDocs("/mcp-docs");
 
 A strict, copy-able .NET setup where the rules fail the build instead of waiting for code review. It's a template repo, not a package:
 
-- **Everything in one copy-paste:** .NET 10 with nullable and `AnalysisMode=All`, warnings as errors, StyleCop, SonarAnalyzer, explicit types, and banned APIs (no `DateTime.Now`, inject a clock).
+- **Everything in one copy-paste:** .NET 11 with nullable and `AnalysisMode=All`, warnings as errors, StyleCop, SonarAnalyzer, explicit types, and banned APIs (no `DateTime.Now`, inject a clock).
 - **Type and model rules:** TypeRules for the shape of types, and ModelRules for EF Core.
 - **Written for AI agents too.** A `CLAUDE.md` carries the same rules, so an agent that drifts gets a compiler error, not a lecture.
 
@@ -140,7 +140,7 @@ Offline-first flashcards app that installs from the browser to a phone, tablet o
 - **Cloud & DevOps:** AWS (EC2, ECS, RDS, S3, SES, SNS, CloudWatch), Docker, GitLab CI, GitHub Actions, Azure DevOps
 - **Integrations:** Auth0, Stripe, Stream (delivery aggregators)
 - **Testing:** xUnit, Moq, Testcontainers
-- **Frontend (logic side):** Vue.js, TypeScript
+- **Frontend:** TypeScript, Vue.js (logic side), React (web and admin apps shipped with Claude Code)
 - **AI:** Claude Code (agentic workflows, custom skills), MCP, LLM integration, prompt design
 
 ### Find me
